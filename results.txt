@@ -1,3 +1,5 @@
 Kalle (Magician) vs Computer (Dragon) - Winner: Kalle - Rounds: 5
 1 (Knight) vs Computer (Ranger) - Winner: 1 - Rounds: 16
 Johan (Knight) vs Computer (Magician) - Winner: Computer - Rounds: 21
+Sophia (Knight) vs Computer (Dragon) - Winner: Sophia - Rounds: 9
+Sophia (Magician) vs Computer (Ranger) - Winner: Sophia - Rounds: 9

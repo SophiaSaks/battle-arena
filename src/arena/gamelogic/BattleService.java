@@ -51,6 +51,7 @@ public class BattleService {
             }
             case DEFEND -> attacker.setDefendActive(true);
             case DODGE -> attacker.setDodgeActive(true);
+
         }
     }
 
@@ -69,7 +70,7 @@ public class BattleService {
 
     public static void setUpPlayer(int choice, Player player) {
         player.selectCharacter(choice, player);
-        System.out.println(player.getName() + " picked: " + player.getCharacter().getName());
+        System.out.println(player.getName() + " picked: " + player.getCharacter().getName() + " with superpower: " + player.getCharacter().getSuperPower());
     }
 
     public static void playMatch(Player player, Player computer, BattleService battleService) {
@@ -89,7 +90,7 @@ public class BattleService {
                 int action = random.nextInt(2) + 1;
 
                 if (action == 2) {
-                    System.out.println(computer.getName() + " used a superpower!");
+                    System.out.println(computer.getName() + " used " + computer.getCharacter().getSuperPower());
                 }
                 executeAction(action, computer, player, battleService);
             }

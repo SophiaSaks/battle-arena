@@ -42,7 +42,7 @@ public class Menu {
         player.setName(name);
 
         System.out.println("Hi " + player.getName() + "! Pick a character:");
-        System.out.println("1. Magician\n2. Knight\n3. Dragon\n4. Ranger");
+        System.out.println("1. Magician - 150 HP, HEAL \n2. Knight - 120 HP, DEFEND\n3. Dragon - 80 HP, SURPRISE ATTACK\n4. Ranger - 100 HP, DODGE");
         int characterChoice = BattleService.readChoice(1, 4);
 
         BattleService.setUpPlayer(characterChoice, player);
